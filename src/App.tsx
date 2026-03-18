@@ -20,7 +20,7 @@ export default function App() {
               und den src-Pfad unten anpassen (z.B. src="/bild.png").
             */}
             <img 
-              src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=1000&auto=format&fit=crop" 
+              src="/bild.png" 
               alt="Willkommen" 
               className="w-full h-auto object-cover max-h-[600px]"
               referrerPolicy="no-referrer"
